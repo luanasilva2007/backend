@@ -1,0 +1,28 @@
+C:\Users\59669967848\Desktop\projetos\senaistore\bin\Debug\net10.0\senaistore.exe
+C:\Users\59669967848\Desktop\projetos\senaistore\bin\Debug\net10.0\senaistore.deps.json
+C:\Users\59669967848\Desktop\projetos\senaistore\bin\Debug\net10.0\senaistore.runtimeconfig.json
+C:\Users\59669967848\Desktop\projetos\senaistore\bin\Debug\net10.0\senaistore.dll
+C:\Users\59669967848\Desktop\projetos\senaistore\bin\Debug\net10.0\senaistore.pdb
+C:\Users\59669967848\Desktop\projetos\senaistore\obj\Debug\net10.0\senaistore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\59669967848\Desktop\projetos\senaistore\obj\Debug\net10.0\senaistore.AssemblyInfoInputs.cache
+C:\Users\59669967848\Desktop\projetos\senaistore\obj\Debug\net10.0\senaistore.AssemblyInfo.cs
+C:\Users\59669967848\Desktop\projetos\senaistore\obj\Debug\net10.0\senaistore.csproj.CoreCompileInputs.cache
+C:\Users\59669967848\Desktop\projetos\senaistore\obj\Debug\net10.0\senaistore.dll
+C:\Users\59669967848\Desktop\projetos\senaistore\obj\Debug\net10.0\refint\senaistore.dll
+C:\Users\59669967848\Desktop\projetos\senaistore\obj\Debug\net10.0\senaistore.pdb
+C:\Users\59669967848\Desktop\projetos\senaistore\obj\Debug\net10.0\senaistore.genruntimeconfig.cache
+C:\Users\59669967848\Desktop\projetos\senaistore\obj\Debug\net10.0\ref\senaistore.dll
+C:\Users\59669967848\Desktop\luana trabalhos do senai\projetos\senaistore\bin\Debug\net10.0\senaistore.exe
+C:\Users\59669967848\Desktop\luana trabalhos do senai\projetos\senaistore\bin\Debug\net10.0\senaistore.deps.json
+C:\Users\59669967848\Desktop\luana trabalhos do senai\projetos\senaistore\bin\Debug\net10.0\senaistore.runtimeconfig.json
+C:\Users\59669967848\Desktop\luana trabalhos do senai\projetos\senaistore\bin\Debug\net10.0\senaistore.dll
+C:\Users\59669967848\Desktop\luana trabalhos do senai\projetos\senaistore\bin\Debug\net10.0\senaistore.pdb
+C:\Users\59669967848\Desktop\luana trabalhos do senai\projetos\senaistore\obj\Debug\net10.0\senaistore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\59669967848\Desktop\luana trabalhos do senai\projetos\senaistore\obj\Debug\net10.0\senaistore.AssemblyInfoInputs.cache
+C:\Users\59669967848\Desktop\luana trabalhos do senai\projetos\senaistore\obj\Debug\net10.0\senaistore.AssemblyInfo.cs
+C:\Users\59669967848\Desktop\luana trabalhos do senai\projetos\senaistore\obj\Debug\net10.0\senaistore.csproj.CoreCompileInputs.cache
+C:\Users\59669967848\Desktop\luana trabalhos do senai\projetos\senaistore\obj\Debug\net10.0\senaistore.dll
+C:\Users\59669967848\Desktop\luana trabalhos do senai\projetos\senaistore\obj\Debug\net10.0\refint\senaistore.dll
+C:\Users\59669967848\Desktop\luana trabalhos do senai\projetos\senaistore\obj\Debug\net10.0\senaistore.pdb
+C:\Users\59669967848\Desktop\luana trabalhos do senai\projetos\senaistore\obj\Debug\net10.0\senaistore.genruntimeconfig.cache
+C:\Users\59669967848\Desktop\luana trabalhos do senai\projetos\senaistore\obj\Debug\net10.0\ref\senaistore.dll
